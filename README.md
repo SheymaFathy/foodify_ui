@@ -21,4 +21,4 @@ A modern and clean Flutter UI Kit for restaurant and food ordering apps.
 - Clean Structure
 
 ## Author
-Your Name
+Shaimaa Fathy Zaki
